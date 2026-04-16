@@ -1,0 +1,21 @@
+
+body{
+    background-color: bisque;
+}
+
+h1{
+    text-align: center;
+}
+
+.barra{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.imagen_ropa{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    
+}
